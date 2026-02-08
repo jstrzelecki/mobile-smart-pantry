@@ -1,7 +1,9 @@
 # 📱 Smart Pantry Project
 
 **Project**: *Red Planet Pantry (Mars Colony)*
+
 **Status projektu**: PRE-LAUNCH Klient: Alan Musk (CEO of Space-X) 
+
 **Cel**: Przetrwanie pierwszych kolonistów na Marsie.
 
 ## 🔴 Mission Briefing
@@ -54,7 +56,7 @@ Pracujemy jak prawdziwy zespół inżynierów:
 - *Mission Specialist* (Osoba B) zostaje dodany jako Collaborator.
 - Pracujecie na gałęziach (ang. Branches). 
 
-
+---
 
 ## 📦 Definition of Done (Kiedy misja jest sukcesem?)
 [ ] Aplikacja uruchamia się bez awarii (ang. Crash).
@@ -66,7 +68,7 @@ Pracujemy jak prawdziwy zespół inżynierów:
 [ ] Kod na GitHubie jest przejrzysty i opisany w języku technicznym.
 
 
-
+---
 ## 🔴  "Red Alert" & "Mission Control"
 
 ### *Critical Levels* (*System Red Alert*) 🚨
@@ -82,6 +84,15 @@ Inżynierowie nie pracują w chaosie. Wasz postęp musi być widoczny dla centra
 * Zadanie: W Waszym repozytorium na GitHubie uruchomcie sekcję Projects i stwórzcie tablicę Kanban.
 * Kolumny: To Do (Do zrobienia), In Progress (W trakcie), Review/Testing (Testowanie), Done (Gotowe).
 * Wymóg: Każda funkcja (np. "Obsługa JSON", "Layout XML") musi być osobnym zadaniem (ang. Issue) na tablicy.
+
+---
+## 🛡️ *Safety Protocol* (*ViewBinding*): 
+
+W projekcie używamy ViewBinding. 
+
+Nie używamy `findViewById`. 
+
+Pamiętajcie, że każda zmiana nazwy ID w XMLu (np. `@+id/btn_save`) zostanie natychmiast odzwierciedlona w kodzie jako` binding.btnSave`. 
 
 
 

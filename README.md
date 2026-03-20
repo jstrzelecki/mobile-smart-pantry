@@ -96,4 +96,38 @@ Pamiętajcie, że każda zmiana nazwy ID w XMLu (np. `@+id/btn_save`) zostanie n
 
 
 
+---
+# PRACA Z KANBAN
+Przykładowe zagadnienia 
+
+##  ETAP 1: Fundamenty 
+- Konfiguracja ViewBinding: Włączenie obsługi widoków w pliku build.gradle.
+- Przygotowanie pliku JSON: Stworzenie struktury danych pantry.json w folderze raw.
+- Model Danych: Stworzenie klasy Kotlinowej Product (id, nazwa, ilość, jednostka, kategoria).
+- Layout Główny: Przygotowanie activity_main.xml z elementem RecyclerView.
+
+## ETAP 2: Logika Systemu 
+- Parser JSON: Stworzenie funkcji odczytującej plik z raw i zamieniającej go na listę obiektów (Kotlin Serialization).
+- Adapter Listy: Stworzenie klasy `PantryAdapter` do obsługi ListView
+- Layout Elementu: Zaprojektowanie pojedynczego wiersza listy (np. ikona, nazwa produktu, licznik).
+
+## ETAP 3: Interakcja 
+- Przycisk Dodawania: Funkcja zwiększająca ilość wybranego produktu o 1.
+- Przycisk Zużycia: Funkcja zmniejszająca ilość (z blokadą schodzenia poniżej zera).
+- Dynamiczna Kolorystyka: Zmiana koloru tekstu na czerwony, gdy ilość produktu spadnie poniżej np. 3 sztuk (Low Stock Alert).
+
+## ETAP 4: Szlifowanie 
+- Filtrowanie: Dodanie prostych przycisków do filtrowania (np. "Tylko Żywność", "Tylko Tlen").
+- Search View: Wyszukiwarka produktów po nazwie.
+- Dokumentacja: Uzupełnienie sekcji "Załoga" w pliku README.
+
+
+
+
+
+
+
+
+
+
 
